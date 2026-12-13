@@ -52,3 +52,7 @@ Then open http://localhost:5173.
 **Product Listing on a phone**
 
 ![Product listing on a phone](screenshots/listing-mobile.png)
+
+## Live Demo (stretch goal)
+
+https://binhi-farm-supply.vercel.app/

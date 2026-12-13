@@ -17,9 +17,9 @@ export default function Layout({ children }: LayoutProps) {
     <div className="flex min-h-screen flex-col">
       <header className="sticky top-0 z-10 border-b border-slate-200 bg-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 md:px-6">
-          <Link to="/" className="flex items-center gap-2 font-bold text-green-800">
-            <Sprout className="size-6" aria-hidden="true" />
-            <span className="text-lg md:text-xl">Binhi Farm Supply</span>
+          <Link to="/" className="flex items-center gap-2 whitespace-nowrap font-bold text-green-800">
+            <Sprout className="size-6 shrink-0" aria-hidden="true" />
+            <span className="text-base sm:text-lg md:text-xl">Binhi Farm Supply</span>
           </Link>
 
           <nav className="flex items-center gap-1 md:gap-2">
